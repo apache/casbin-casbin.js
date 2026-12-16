@@ -31,7 +31,7 @@ from pathlib import Path
 
 PROJECT = "casbin-js"
 COMPONENT = "casbin-js"
-EXPECTED_PACKAGE = "apache-casbin.js"
+EXPECTED_PACKAGE = "casbin.js"
 MANIFEST = "package.json"
 ASF_BASE = "https://downloads.apache.org/incubator/casbin"
 
