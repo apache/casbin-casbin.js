@@ -17,9 +17,13 @@ specific language governing permissions and limitations
 under the License.
 -->
 
-# 1.3.0 (unreleased)
+# 1.3.1 (unreleased)
 
-- Publish future versions as `apache-casbin.js`; update consumer imports accordingly.
+- Keep the existing `casbin.js` npm package and import path.
+
+# 1.3.0
+
+- Use `apache-casbin.js` in the 1.3.0 source package metadata.
 - Support permission cookies, multiple roles and role inheritance, including domain models.
 - Accept backend model/policy exports in manual mode and improve permission loading and cache handling.
 - Modernize the development dependencies and validate Node.js 20, 22 and 24 in CI.
